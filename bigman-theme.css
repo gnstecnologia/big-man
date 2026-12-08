@@ -30,7 +30,7 @@ body.bigman-theme{background:var(--bm-black)!important;color:var(--bm-white)!imp
 
 .bigman-theme #inicio{background:var(--bm-black)!important}
 .bigman-theme #inicio .animate-kenburns img{display:none!important}
-.bigman-theme #inicio .bigman-hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center center;z-index:0;filter:saturate(.82) contrast(1.06);transform:scale(1.01)}
+.bigman-theme #inicio .bigman-hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center center;z-index:0;filter:saturate(.82) contrast(1.06);transform:scale(1.35);will-change:translate}
 .bigman-theme #inicio .bigman-hero-video-overlay{position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(13,13,13,.48),rgba(13,13,13,.28) 42%,rgba(13,13,13,.84) 100%);pointer-events:none}
 .bigman-theme #inicio .gutter{z-index:4}
 .bigman-theme #inicio h1 img{display:block!important;width:clamp(112px,16vw,210px)!important;max-width:58vw!important;height:auto!important;max-height:none!important;margin:0 auto!important;object-fit:contain!important}
