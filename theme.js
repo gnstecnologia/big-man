@@ -13,7 +13,7 @@
   }
 
   function num(attr) {
-    return el.getAttribute(attr).split(',').map(Number);
+    return this.getAttribute(attr).split(',').map(Number);
   }
 
   function apply() {
