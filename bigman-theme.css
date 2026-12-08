@@ -28,7 +28,6 @@ body.bigman-theme{background:var(--bm-black)!important;color:var(--bm-white)!imp
 .bigman-theme .bigman-image-strip img:first-child{height:360px}
 @media(max-width:800px){.bigman-theme .bigman-benefits{grid-template-columns:repeat(2,minmax(0,1fr))}.bigman-theme .bigman-image-strip{grid-template-columns:1fr}.bigman-theme .bigman-image-strip img,.bigman-theme .bigman-image-strip img:first-child{height:230px}}
 
-
 .bigman-theme #inicio{background:var(--bm-black)!important}
 .bigman-theme #inicio .animate-kenburns img{display:none!important}
 .bigman-theme #inicio .bigman-hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center center;z-index:0;filter:saturate(.82) contrast(1.06);transform:scale(1.01)}
@@ -38,7 +37,4 @@ body.bigman-theme{background:var(--bm-black)!important;color:var(--bm-white)!imp
 .bigman-theme #inicio h1{display:flex;justify-content:center;align-items:center;margin:0!important}
 @media(max-width:640px){.bigman-theme #inicio h1 img{width:clamp(112px,34vw,175px)!important}.bigman-theme #inicio .bigman-hero-video{object-position:58% center}}
 
-html.js main section:not([id="inicio"]){opacity:0;transform:translateY(28px);transition:opacity .8s cubic-bezier(.22,1,.36,1),transform .8s cubic-bezier(.22,1,.36,1)}
-html.js main section.is-inview{opacity:1;transform:none}
 html{scroll-behavior:smooth}
-@media(prefers-reduced-motion:reduce){html.js main section:not([id="inicio"]){opacity:1;transform:none;transition:none}}
