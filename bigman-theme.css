@@ -38,3 +38,5 @@ body.bigman-theme{background:var(--bm-black)!important;color:var(--bm-white)!imp
 @media(max-width:640px){.bigman-theme #inicio h1 img{width:clamp(112px,34vw,175px)!important}.bigman-theme #inicio .bigman-hero-video{object-position:58% center}}
 
 html{scroll-behavior:smooth}
+
+[data-stack]{position:relative!important;top:auto!important}
