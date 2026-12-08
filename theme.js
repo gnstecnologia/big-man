@@ -1,7 +1,25 @@
 (function () {
+  var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // ---- 1. Cartas empilhadas (StackSection) ----
+  function layoutStack() {
+    var stacks = document.querySelectorAll('[data-stack]');
+    for (var i = 0; i < stacks.length; i++) {
+      var el = stacks[i];
+      el.style.top = Math.min(0, window.innerHeight - el.offsetHeight) + 'px';
+    }
+  }
+  layoutStack();
+  window.addEventListener('resize', layoutStack);
+  if ('ResizeObserver' in window) {
+    var ro = new ResizeObserver(layoutStack);
+    document.querySelectorAll('[data-stack]').forEach(function (el) { ro.observe(el); });
+  }
+
+  // ---- 2. Parallax ----
+  if (reduced) return;
   var els = document.querySelectorAll('[data-parallax-y],[data-parallax-x],[data-parallax-opacity]');
   if (!els.length) return;
-  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
   function progress(el, mode) {
     var r = el.getBoundingClientRect();

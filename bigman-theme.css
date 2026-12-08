@@ -39,4 +39,3 @@ body.bigman-theme{background:var(--bm-black)!important;color:var(--bm-white)!imp
 
 html{scroll-behavior:smooth}
 
-[data-stack]{position:relative!important;top:auto!important}
