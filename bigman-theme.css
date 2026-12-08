@@ -37,3 +37,8 @@ body.bigman-theme{background:var(--bm-black)!important;color:var(--bm-white)!imp
 .bigman-theme #inicio h1 img{display:block!important;width:clamp(112px,16vw,210px)!important;max-width:58vw!important;height:auto!important;max-height:none!important;margin:0 auto!important;object-fit:contain!important}
 .bigman-theme #inicio h1{display:flex;justify-content:center;align-items:center;margin:0!important}
 @media(max-width:640px){.bigman-theme #inicio h1 img{width:clamp(112px,34vw,175px)!important}.bigman-theme #inicio .bigman-hero-video{object-position:58% center}}
+
+html.js main section:not(#inicio){opacity:0;transform:translateY(28px);transition:opacity .8s cubic-bezier(.22,1,.36,1),transform .8s cubic-bezier(.22,1,.36,1)}
+html.js main section.is-inview{opacity:1;transform:none}
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html.js main section:not(#inicio){opacity:1;transform:none;transition:none}}
